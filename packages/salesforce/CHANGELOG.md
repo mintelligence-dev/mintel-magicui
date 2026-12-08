@@ -1,4 +1,4 @@
-# @m-intelligence/salesforce
+# @mintelligence/salesforce
 
 Lightning Web Components, static resources and deploy scripts for Salesforce.
 
