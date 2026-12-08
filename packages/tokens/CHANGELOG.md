@@ -1,4 +1,6 @@
-# @m-intelligence/tokens
+# @mintelligence/tokens
+
+Renamed from `@m-intelligence/tokens`: the first release under the new name is 0.3.1, the same as `@m-intelligence/tokens` 0.3.1. The old package stays on npm, deprecated, with a pointer to the new name.
 
 ## 0.3.1 — 2026-11-21
 
